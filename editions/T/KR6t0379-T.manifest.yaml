@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0379/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0379/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0379_001-T.yaml, hash: 'sha256:1e33e5fcff227e7d2af41faf49a75fc57f5fa6f03bfb057bc03fe596973d3965'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0379_001-T.markers.yaml, hash: 'sha256:9cf523f1079532eba061f5d078cdc037a381ae461c4e2790f96250eaf7e6b667'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 14353
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0379_T_001-0771a03.h.1
+    span:
+    - body
+    - 0
+    - 14353
+  label: 蓮如上人御文
+  type: section
+  level: 2
+metadata:
+  title: 蓮如上人御文
+  identifiers:
+    krp: KR6t0379
+    canon: T
+    vol: '83'
+    'no': '2668'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0379.xml
+  edition:
+    short: T
+hash: sha256:d0935dbeceecf2f365f84a8a0e3073a2c7c1f3dac8d9d59bc631b98dc665e73f
